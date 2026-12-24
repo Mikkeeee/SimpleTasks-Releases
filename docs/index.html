@@ -43,6 +43,15 @@ strong{color:#223959}
 footer{padding-top:4px;font-size:14px;flex-wrap:wrap;gap:12px}
 @media(max-width:800px){.hero,.cards{grid-template-columns:1fr}.demo{display:none}.intro{max-width:none}section.card{padding:22px}nav a{margin-left:10px;font-size:13px}}
 @media(max-width:490px){nav a:first-child{display:none}.cta{font-size:15px;padding:14px}.brand{font-size:18px}.hero{padding:24px 19px}}
+a{color:#174eae;text-underline-offset:3px}
+.card p+p,.policy p+p{margin-top:12px}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px}
+.policy{max-width:780px;margin:0 auto 24px;background:white;border:1px solid #dfe7f2;border-radius:18px;padding:clamp(20px,5vw,48px);overflow-wrap:anywhere}
+.policy h1{font-size:clamp(31px,5vw,44px);margin:12px 0}
+.policy h2{margin-top:26px;font-size:21px}
+.policy .meta{margin-bottom:24px}
+.policy .summary{font-size:18px;background:#edf4ff;border-left:3px solid #2060e9;padding:14px 18px;border-radius:4px}
+.policy ol{margin-bottom:14px}
 </style>
 </head>
 <body>
@@ -55,7 +64,7 @@ footer{padding-top:4px;font-size:14px;flex-wrap:wrap;gap:12px}
 <div>
 <div class="label">Windows desktop app</div>
 <h1>SimpleTasks<br>for Windows</h1>
-<p class="intro">Keep notes, files and reminders with each task. Your tasks stay on your PC, ready when you’re offline.</p>
+<p class="intro">Organize tasks, rich-text notes, files and reminders on your PC. Work offline or connect Google Drive to sync across Windows computers.</p>
 <a class="cta" href="https://github.com/Mikkeeee/SimpleTasks-Releases/releases/download/v1.1.21.61/SimpleTasks-1.1.21.61.zip"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download SimpleTasks</a>
 <div class="meta"><span>v1.1.21.61</span><span>ZIP · 1.80 MB</span><span>Windows x64</span></div>
 </div>
@@ -68,12 +77,22 @@ footer{padding-top:4px;font-size:14px;flex-wrap:wrap;gap:12px}
 </div>
 </section>
 <div class="cards">
+<section class="card" id="features"><h2>Keep the details with the task</h2>
+<p>SimpleTasks is a Windows task manager by Mike Allen. Turn a note into a checklist, attach files or Outlook messages, and set due dates and repeating reminders.</p>
+<p>Pin important tasks, search your notes or filter by category and priority. Close to the system tray to keep reminders running while you work.</p>
+</section>
+<section class="card" id="drive"><h2>Optional Google Drive sync</h2>
+<p>Choose <strong>Settings → Cloud storage</strong> and sign in on each PC with the same Google account. SimpleTasks uses a private folder in Drive to sync saved tasks, notes, reminders, deleted tasks and attachments. It can’t browse your other Drive files with this permission.</p>
+<p>Use <strong>Merge tasks</strong> to combine existing lists. You can also keep everything local. <a href="privacy.html#drive">How sync handles your data</a></p>
+</section>
+</div>
+<div class="cards">
 <section class="card" id="changes"><h2>What’s new</h2>
 <div class="meta"><span>Version 1.1.21.61</span><span>December 23, 2026</span></div>
 <ul><li>Merge tasks from this PC and Google Drive. Review conflicting tasks individually and keep recovery copies of both lists.</li></ul>
 </section>
 <section class="card" id="install"><h2>Installation</h2>
-<p>Requires a valid SimpleTasks license and 64-bit Windows 10 or 11.</p>
+<p>Requires a valid SimpleTasks license and 64-bit Windows 10 or 11. Already installed? Open <strong>Settings → Updates</strong>.</p>
 <ol>
 <li>Extract all files from the downloaded ZIP.</li>
 <li>Run <strong>Setup.bat</strong>. Setup checks for the .NET 10 Desktop Runtime and installs it if needed.</li>
@@ -82,5 +101,5 @@ footer{padding-top:4px;font-size:14px;flex-wrap:wrap;gap:12px}
 </section>
 </div>
 </main>
-<footer>SimpleTasks for Windows<span>Already installed? Open Settings → Updates.</span></footer>
+<footer><span>SimpleTasks for Windows · Mike Allen</span><div class="links"><a href="./">Download</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></div></footer>
 </body></html>
